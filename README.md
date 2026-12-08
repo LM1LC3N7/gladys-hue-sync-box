@@ -90,3 +90,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+Philips Hue and its logo are trademarks of Signify Holding B.V.; PHILIPS is a registered trademark of Koninklijke Philips N.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Signify or Koninklijke Philips N.V.

@@ -142,3 +142,5 @@ journaux.
 
 L'intégration ne parle qu'à vos Sync Box, sur votre réseau local, sans
 aucun compte.
+
+Philips Hue et son logo sont des marques de Signify Holding B.V. ; PHILIPS est une marque déposée de Koninklijke Philips N.V. Cette intégration est non officielle, sans lien avec Signify ni Koninklijke Philips N.V., et non approuvée par eux.

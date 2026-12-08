@@ -81,6 +81,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; header logo of https://www.philips-hue.com/en-ca (https://www.philips-hue.com/content/dam/hue/masters/navigation/hue_logo_1-1.svg, copied as is to assets/logo.svg); the website terms (/en-ca/support/legal/terms-conditions, section 9) only ask to follow Signify's instructions when referencing its marks (trademarks.lighting@signify.com), no ban; holders read there: Signify Holding B.V. (its marks) and Koninklijke Philips N.V. (PHILIPS).
+
 - **Not a duplicate** (checked 2026-10-16): the Gladys core master
   (0027571e, 2026-10-16) has a `philips-hue` service for the Hue bridge only
   (`git grep -i 'huesync\|sync box\|hdmi sync\|/api/v1/execution'` over

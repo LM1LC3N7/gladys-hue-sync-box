@@ -130,3 +130,5 @@ the screens nor written in the logs.
 
 The integration only talks to your Sync Boxes, on your local network, without
 any account.
+
+Philips Hue and its logo are trademarks of Signify Holding B.V.; PHILIPS is a registered trademark of Koninklijke Philips N.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Signify or Koninklijke Philips N.V.
